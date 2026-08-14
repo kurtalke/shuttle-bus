@@ -1,0 +1,57 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="SHUTTLE BUS MANIFEST" android:textSize="24sp"
+            android:textStyle="bold" android:gravity="center" android:paddingBottom="12dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Trip Information" android:textStyle="bold" android:textSize="18sp"/>
+
+        <EditText android:id="@+id/dateEdit" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Date" android:focusable="false"
+            android:clickable="true"/>
+
+        <Spinner android:id="@+id/busSpinner" android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/driverEdit" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Driver Name"/>
+
+        <EditText android:id="@+id/emailEdit" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Declared Email Address"
+            android:inputType="textEmailAddress"/>
+
+        <TextView android:id="@+id/statusText" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="TRIP OPEN"
+            android:textStyle="bold" android:textSize="16sp" android:padding="10dp"/>
+
+        <TextView android:id="@+id/countText" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Passengers: 0"
+            android:textSize="22sp" android:textStyle="bold" android:gravity="center"
+            android:padding="12dp"/>
+
+        <Button android:id="@+id/scanButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="SCAN EMPLOYEE QR CODE"/>
+
+        <Button android:id="@+id/historyButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="MANIFEST HISTORY"/>
+
+        <Button android:id="@+id/sendButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="SEND MANIFEST"/>
+
+        <Button android:id="@+id/closeButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="CLOSE / FINALIZE TRIP"/>
+
+        <Button android:id="@+id/newTripButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="NEW TRIP"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Every scan is saved locally immediately. Duplicate EMP IDs are blocked within the current trip."
+            android:textSize="13sp" android:paddingTop="12dp"/>
+    </LinearLayout>
+</ScrollView>

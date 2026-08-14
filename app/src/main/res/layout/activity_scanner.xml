@@ -1,0 +1,12 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="SCAN EMPLOYEE QR CODE\nAlign the QR code inside the camera view"
+        android:textColor="#FFFFFF" android:textSize="18sp" android:gravity="center"
+        android:background="#99000000" android:padding="16dp"/>
+    <Button android:id="@+id/closeButton" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="DONE"
+        android:layout_gravity="bottom|center_horizontal" android:layout_margin="24dp"/>
+</FrameLayout>
